@@ -59,19 +59,7 @@ jwt.expiration=3600000
 ▶️ Ejecución
 Clonar el repositorio:
 
-bash
-Copiar
-Editar
-git clone https://github.com/tu-usuario/foro-hub-api.git
-cd foro-hub-api
-Configurar la base de datos PostgreSQL y credenciales en application.properties.
 
-Ejecutar el proyecto:
-
-bash
-Copiar
-Editar
-./mvnw spring-boot:run
 🔑 Endpoints principales
 Autenticación
 POST /auth/login → Iniciar sesión y obtener token JWT.
