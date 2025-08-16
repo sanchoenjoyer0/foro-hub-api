@@ -1,0 +1,1 @@
+CREATE TYPE topico_status AS ENUM ('ABIERTO', 'CERRADO', 'RESUELTO');
